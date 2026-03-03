@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arte das Vendas - Consultoria Automotiva</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-dark': '#03223f',
+                        'brand-blue-light': '#0a3a66',
+                        'brand-accent': '#ffffff',
+                        'brand-surface': '#052d52',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #03223f;
+            background-image: radial-gradient(circle at top right, rgba(10, 58, 102, 0.6) 0%, transparent 50%),
+                              radial-gradient(circle at bottom left, rgba(255, 255, 255, 0.03) 0%, transparent 40%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+        
+        .glass-card {
+            background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(12px);
+        }
+
+        .white-gradient-text {
+            background: linear-gradient(90deg, #ffffff 0%, #cbd5e1 50%, #ffffff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .photo-mask {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+
+        .video-logo-container {
+            width: 120px;
+            height: 120px;
+            overflow: hidden;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .video-logo-container video {
+            width: 140%; /* Ligeiramente maior para cobrir bordas da animação */
+            height: 140%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="text-gray-100 antialiased selection:bg-white selection:text-brand-dark">
+
+    <!-- Navegação -->
+    <nav class="w-full absolute top-0 left-0 z-50 p-6 flex justify-between items-start max-w-7xl mx-auto right-0">
+        <div class="text-2xl md:text-3xl font-black tracking-tighter text-white uppercase leading-none mt-4">
+            ARTE DAS VENDAS<span class="text-blue-400 block text-xs font-bold tracking-[0.3em] mt-1">JOSÉ & ROBINSON</span>
+        </div>
+        
+        <!-- Logo em Vídeo no Canto Direito -->
+        <div class="flex flex-col items-end gap-4">
+            <div class="video-logo-container shadow-2xl">
+                <video autoplay loop muted playsinline>
+                    <source src="Animação_Minimalista_Para_Site.mp4" type="video/mp4">
+                </video>
+            </div>
+            <a href="https://wa.me/5511916662095?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20m%C3%A9todo%20Arte%20das%20Vendas" target="_blank" class="hidden md:flex items-center gap-3 text-[10px] font-black uppercase tracking-widest border border-white/20 px-5 py-2 hover:bg-white hover:text-brand-dark transition-all">
+                Consultoria Direta <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-48 md:pt-60 pb-20 px-4 max-w-7xl mx-auto flex flex-col items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Coluna Texto -->
+            <div class="lg:col-span-7 z-10 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-white text-[10px] font-bold uppercase tracking-[0.2em] mb-8">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span>
+                    +10 Anos de Autoridade Automotiva
+                </div>
+                
+                <h1 class="font-black tracking-tighter mb-6 text-white leading-[0.85]">
+                    <span class="text-[12vw] sm:text-7xl lg:text-8xl block">DOMINE AS</span>
+                    <span class="white-gradient-text text-[9vw] sm:text-6xl lg:text-7xl block">VENDAS.</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-gray-400 max-w-2xl leading-relaxed mb-10 mx-auto lg:mx-0">
+                    Treinamento comercial especializado para <strong class="text-white">lojas de carros</strong> (consignados ou estoque próprio). Aceleramos sua previsibilidade de vendas com a metodologia validada nos maiores cases do Brasil.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="https://wa.me/5511916662095?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20m%C3%A9todo%20Arte%20das%20Vendas" target="_blank" class="group flex items-center justify-center gap-4 py-5 px-10 bg-white text-brand-dark rounded-none font-black text-sm uppercase tracking-widest hover:bg-gray-200 transition-all">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        Falar com Especialista
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna Imagens Consultores -->
+            <div class="lg:col-span-5 relative flex justify-center lg:justify-end gap-4 h-[400px] md:h-[550px]">
+                <div class="relative w-1/2 mt-12 animate-float">
+                    <img src="ROBINHO-BLAZE-AZUL3.png" alt="Robinson" class="h-full w-full object-cover rounded-2xl border border-white/10 shadow-2xl photo-mask">
+                </div>
+                <div class="relative w-1/2 animate-float" style="animation-delay: -3s;">
+                    <img src="3 (1).png" alt="José" class="h-full w-full object-cover rounded-2xl border border-white/10 shadow-2xl photo-mask">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cases de Sucesso -->
+    <div class="w-full bg-black/30 border-y border-white/5 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-center text-[10px] font-black uppercase tracking-[0.4em] text-white/40 mb-10">Cases de Sucesso & Parceiros</p>
+            <div class="flex flex-wrap justify-center items-center gap-10 md:gap-20 grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+                <span class="text-xl md:text-3xl font-black italic tracking-tighter">TCAR <span class="text-blue-500">IMPORTS</span></span>
+                <span class="text-xl md:text-3xl font-black tracking-tighter underline decoration-blue-500">AUTO CAR</span>
+                <span class="text-xl md:text-3xl font-black tracking-widest text-white">DANIEL RIBEIRO</span>
+                <span class="text-xl md:text-2xl font-light tracking-widest">ARTEDASVENDAS</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Metodologia Section -->
+    <section class="py-24 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-20 reveal">
+            <h2 class="text-3xl md:text-5xl font-black text-white uppercase tracking-tight">TREINAMENTO <br><span class="white-gradient-text">360º PARA LOJAS</span></h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass-card p-10 reveal">
+                <div class="text-blue-400 text-3xl mb-8"><i class="fa-solid fa-users-gear"></i></div>
+                <h4 class="text-lg font-bold text-white mb-4 uppercase tracking-wider">Time de Vendas</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">Técnicas de abordagem, contorno de objeções no pátio e fechamento agressivo para aumentar o giro de estoque.</p>
+            </div>
+            <div class="glass-card p-10 border-b-4 border-b-blue-500 reveal delay-100">
+                <div class="text-blue-400 text-3xl mb-8"><i class="fa-solid fa-user-tie"></i></div>
+                <h4 class="text-lg font-bold text-white mb-4 uppercase tracking-wider">Gestores & Gerentes</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">Gestão de leads, acompanhamento de funil e métricas de performance para manter a equipe focada em resultados.</p>
+            </div>
+            <div class="glass-card p-10 reveal delay-200">
+                <div class="text-blue-400 text-3xl mb-8"><i class="fa-solid fa-crown"></i></div>
+                <h4 class="text-lg font-bold text-white mb-4 uppercase tracking-wider">Donos de Lojas</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">Estratégia de escala, previsibilidade financeira e como transformar sua loja em uma marca de autoridade no mercado.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilares Arte das Vendas -->
+    <section class="py-24 px-4 bg-white/5 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <h3 class="text-blue-400 font-bold uppercase tracking-widest text-xs mb-4">Arte das Vendas</h3>
+                <h2 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter mb-8">COMO ALAVANCAMOS <br>SUA CONCESSIONÁRIA.</h2>
+                
+                <div class="space-y-6">
+                    <div class="p-6 border border-white/10 hover:border-blue-500/50 transition-colors">
+                        <h4 class="text-white font-bold uppercase text-sm mb-2"><i class="fa-solid fa-check-double text-blue-400 mr-2"></i> Metodologia Consignada</h4>
+                        <p class="text-gray-400 text-xs">Aprenda a captar e vender veículos de terceiros com máxima rentabilidade e segurança jurídica.</p>
+                    </div>
+                    <div class="p-6 border border-white/10 hover:border-blue-500/50 transition-colors">
+                        <h4 class="text-white font-bold uppercase text-sm mb-2"><i class="fa-solid fa-check-double text-blue-400 mr-2"></i> Scripts de Alta Conversão</h4>
+                        <p class="text-gray-400 text-xs">Treinamos seu time com o que há de mais moderno em persuasão para o setor automotivo.</p>
+                    </div>
+                    <div class="p-6 border border-white/10 hover:border-blue-500/50 transition-colors">
+                        <h4 class="text-white font-bold uppercase text-sm mb-2"><i class="fa-solid fa-check-double text-blue-400 mr-2"></i> Giro de Estoque</h4>
+                        <p class="text-gray-400 text-xs">Processos para não deixar o carro "mofar" no pátio, acelerando a liquidez do seu negócio.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative reveal delay-200">
+                <div class="aspect-video bg-brand-dark rounded-3xl border border-white/10 shadow-3xl flex items-center justify-center p-8 text-center">
+                    <div>
+                        <div class="text-6xl font-black text-white mb-4 italic">+10</div>
+                        <div class="text-xs font-bold text-blue-400 uppercase tracking-widest">Anos Transformando Lojas de Carros</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="py-24 px-4 text-center reveal">
+        <div class="max-w-4xl mx-auto glass-card p-12 md:p-20 relative overflow-hidden">
+            <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-blue-600/10 blur-[100px] rounded-full"></div>
+            
+            <h2 class="text-4xl md:text-6xl font-black text-white mb-8 uppercase tracking-tighter relative z-10">TRANSFORME SUA LOJA <br>EM UMA MÁQUINA.</h2>
+            <p class="text-lg text-gray-400 mb-12 max-w-xl mx-auto relative z-10">Agende um diagnóstico comercial com José e Robinson e descubra onde sua loja está perdendo vendas.</p>
+            
+            <a href="https://wa.me/5511916662095?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20m%C3%A9todo%20Arte%20das%20Vendas" target="_blank" class="inline-flex items-center gap-4 bg-white text-brand-dark px-12 py-6 font-black uppercase text-sm tracking-[0.2em] hover:bg-gray-200 transition-all relative z-10">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                Falar Agora
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 bg-black/40">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-xl font-black tracking-tighter text-white uppercase">
+                ARTE DAS VENDAS<span class="text-blue-400 block text-[10px] font-bold tracking-[0.2em] mt-1">BRASIL - CONSULTORIA AUTOMOTIVA</span>
+            </div>
+            <div class="flex gap-6 text-[10px] font-black uppercase tracking-widest text-gray-500">
+                <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+                <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                <a href="#" class="hover:text-white transition-colors">Cases</a>
+            </div>
+            <p class="text-[9px] text-gray-600 font-bold uppercase tracking-widest">© 2026 Arte das Vendas. Autoridade Automotiva.</p>
+        </div>
+    </footer>
+
+    <script>
+        const observerOptions = { threshold: 0.15 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
