@@ -79,12 +79,12 @@
         }
 
         .photo-mask {
-            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+            mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
         }
 
         .video-logo-container {
-            width: 120px;
-            height: 120px;
+            width: 110px;
+            height: 110px;
             overflow: hidden;
             border-radius: 50%;
             background: rgba(255,255,255,0.05);
@@ -95,7 +95,7 @@
         }
 
         .video-logo-container video {
-            width: 140%; /* Ligeiramente maior para cobrir bordas da animação */
+            width: 140%;
             height: 140%;
             object-fit: cover;
         }
@@ -106,17 +106,16 @@
     <!-- Navegação -->
     <nav class="w-full absolute top-0 left-0 z-50 p-6 flex justify-between items-start max-w-7xl mx-auto right-0">
         <div class="text-2xl md:text-3xl font-black tracking-tighter text-white uppercase leading-none mt-4">
-            ARTE DAS VENDAS<span class="text-blue-400 block text-xs font-bold tracking-[0.3em] mt-1">JOSÉ & ROBINSON</span>
+            ARTE DAS VENDAS<span class="text-blue-400 block text-[10px] font-bold tracking-[0.3em] mt-1">JOSÉ & ROBINSON</span>
         </div>
         
-        <!-- Logo em Vídeo no Canto Direito -->
         <div class="flex flex-col items-end gap-4">
             <div class="video-logo-container shadow-2xl">
                 <video autoplay loop muted playsinline>
                     <source src="Animação_Minimalista_Para_Site.mp4" type="video/mp4">
                 </video>
             </div>
-            <a href="https://wa.me/5511916662095?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20m%C3%A9todo%20Arte%20das%20Vendas" target="_blank" class="hidden md:flex items-center gap-3 text-[10px] font-black uppercase tracking-widest border border-white/20 px-5 py-2 hover:bg-white hover:text-brand-dark transition-all">
+            <a href="https://wa.me/5511916662095?text=Ol%C3%A1,%20vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20m%C3%A9todo%20Arte%20das%20Vendas" target="_blank" class="hidden md:flex items-center gap-3 text-[9px] font-black uppercase tracking-widest border border-white/20 px-4 py-2 hover:bg-white hover:text-brand-dark transition-all">
                 Consultoria Direta <i class="fa-solid fa-arrow-right"></i>
             </a>
         </div>
@@ -126,7 +125,6 @@
     <header class="relative pt-48 md:pt-60 pb-20 px-4 max-w-7xl mx-auto flex flex-col items-center">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
-            <!-- Coluna Texto -->
             <div class="lg:col-span-7 z-10 text-center lg:text-left">
                 <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-white text-[10px] font-bold uppercase tracking-[0.2em] mb-8">
                     <span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span>
@@ -139,7 +137,7 @@
                 </h1>
                 
                 <p class="text-lg md:text-xl text-gray-400 max-w-2xl leading-relaxed mb-10 mx-auto lg:mx-0">
-                    Treinamento comercial especializado para <strong class="text-white">lojas de carros</strong> (consignados ou estoque próprio). Aceleramos sua previsibilidade de vendas com a metodologia validada nos maiores cases do Brasil.
+                    Treinamento comercial especializado para <strong class="text-white">lojas de carros</strong> (consignados ou estoque próprio). Aceleramos sua previsibilidade de vendas.
                 </p>
 
                 <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -150,7 +148,6 @@
                 </div>
             </div>
 
-            <!-- Coluna Imagens Consultores -->
             <div class="lg:col-span-5 relative flex justify-center lg:justify-end gap-4 h-[400px] md:h-[550px]">
                 <div class="relative w-1/2 mt-12 animate-float">
                     <img src="ROBINHO-BLAZE-AZUL3.png" alt="Robinson" class="h-full w-full object-cover rounded-2xl border border-white/10 shadow-2xl photo-mask">
@@ -175,6 +172,58 @@
         </div>
     </div>
 
+    <!-- Seção de Autoridade - Robinson Almeida (Foto Atualizada) -->
+    <section class="py-24 px-4 max-w-7xl mx-auto relative overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <!-- Imagem Robinson (Nova Foto Cinza) -->
+            <div class="reveal relative order-2 lg:order-1">
+                <div class="absolute inset-0 bg-blue-600/10 blur-[100px] -z-10 rounded-full"></div>
+                <img src="ROBINHO-BLAZE-CINZA.png" alt="Robinson Almeida" class="rounded-3xl border border-white/10 shadow-3xl w-full max-w-md mx-auto object-cover photo-mask grayscale-[20%]">
+                <div class="absolute -bottom-6 -right-6 glass-card p-6 md:p-8 animate-float">
+                    <p class="text-3xl md:text-4xl font-black text-white">R$ 10MM+</p>
+                    <p class="text-[10px] font-bold text-blue-400 uppercase tracking-widest">Vendas Geradas</p>
+                </div>
+            </div>
+
+            <!-- Bio Robinson -->
+            <div class="reveal delay-200 order-1 lg:order-2">
+                <h3 class="text-blue-400 font-bold uppercase tracking-widest text-xs mb-4">Sócio & Fundador</h3>
+                <h2 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter mb-6">ROBINSON ALMEIDA</h2>
+                
+                <div class="space-y-6 text-gray-400 text-sm leading-relaxed">
+                    <p class="text-lg font-bold text-gray-200 border-l-4 border-blue-500 pl-6 italic">
+                        Atuou como Closer de vendas em grandes projetos do mercado digital ao lado de nomes como Tiago Tcar, Wagner Cavalcante e Daniel Ribeiro.
+                    </p>
+                    <p>
+                        Com mais de R$10 milhões em vendas geradas ao longo de 4 anos no mercado digital, decidiu levar sua experiência diretamente para empresas através da consultoria Arte das Vendas.
+                    </p>
+                    
+                    <div class="pt-6">
+                        <p class="text-white font-black uppercase text-xs tracking-widest mb-4">Seu trabalho une:</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-blue-400 mt-1"></i>
+                                <span><strong class="text-white">Inteligência comercial:</strong> Análise estratégica para identificar gargalos.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-blue-400 mt-1"></i>
+                                <span><strong class="text-white">Estruturação de processos:</strong> Desenho do fluxo ideal de vendas.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-blue-400 mt-1"></i>
+                                <span><strong class="text-white">Treinamento de elite:</strong> Capacitação para gestores e equipes (digital e presencial).</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <p class="pt-6 text-xs font-medium border-t border-white/10 mt-6">
+                        Foco total em <span class="text-white font-black">alta performance</span> e vendas de <span class="text-white font-black">high ticket</span>, ajudando empresas a crescer com estratégia, números e previsibilidade.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Metodologia Section -->
     <section class="py-24 px-4 max-w-7xl mx-auto">
         <div class="text-center mb-20 reveal">
@@ -187,15 +236,15 @@
                 <h4 class="text-lg font-bold text-white mb-4 uppercase tracking-wider">Time de Vendas</h4>
                 <p class="text-gray-400 text-sm leading-relaxed">Técnicas de abordagem, contorno de objeções no pátio e fechamento agressivo para aumentar o giro de estoque.</p>
             </div>
-            <div class="glass-card p-10 border-b-4 border-b-blue-500 reveal delay-100">
+            <div class="glass-card p-10 border-b-4 border-b-blue-500 bg-white/5 reveal delay-100">
                 <div class="text-blue-400 text-3xl mb-8"><i class="fa-solid fa-user-tie"></i></div>
                 <h4 class="text-lg font-bold text-white mb-4 uppercase tracking-wider">Gestores & Gerentes</h4>
-                <p class="text-gray-400 text-sm leading-relaxed">Gestão de leads, acompanhamento de funil e métricas de performance para manter a equipe focada em resultados.</p>
+                <p class="text-gray-400 text-sm leading-relaxed">Gestão de leads, acompanhamento de funil e métricas de performance para manter a equipe focada.</p>
             </div>
             <div class="glass-card p-10 reveal delay-200">
                 <div class="text-blue-400 text-3xl mb-8"><i class="fa-solid fa-crown"></i></div>
                 <h4 class="text-lg font-bold text-white mb-4 uppercase tracking-wider">Donos de Lojas</h4>
-                <p class="text-gray-400 text-sm leading-relaxed">Estratégia de escala, previsibilidade financeira e como transformar sua loja em uma marca de autoridade no mercado.</p>
+                <p class="text-gray-400 text-sm leading-relaxed">Estratégia de escala, previsibilidade financeira e como transformar sua loja em uma marca de autoridade.</p>
             </div>
         </div>
     </section>
@@ -210,15 +259,11 @@
                 <div class="space-y-6">
                     <div class="p-6 border border-white/10 hover:border-blue-500/50 transition-colors">
                         <h4 class="text-white font-bold uppercase text-sm mb-2"><i class="fa-solid fa-check-double text-blue-400 mr-2"></i> Metodologia Consignada</h4>
-                        <p class="text-gray-400 text-xs">Aprenda a captar e vender veículos de terceiros com máxima rentabilidade e segurança jurídica.</p>
+                        <p class="text-gray-400 text-xs">Aprenda a captar e vender veículos de terceiros com máxima rentabilidade.</p>
                     </div>
                     <div class="p-6 border border-white/10 hover:border-blue-500/50 transition-colors">
                         <h4 class="text-white font-bold uppercase text-sm mb-2"><i class="fa-solid fa-check-double text-blue-400 mr-2"></i> Scripts de Alta Conversão</h4>
-                        <p class="text-gray-400 text-xs">Treinamos seu time com o que há de mais moderno em persuasão para o setor automotivo.</p>
-                    </div>
-                    <div class="p-6 border border-white/10 hover:border-blue-500/50 transition-colors">
-                        <h4 class="text-white font-bold uppercase text-sm mb-2"><i class="fa-solid fa-check-double text-blue-400 mr-2"></i> Giro de Estoque</h4>
-                        <p class="text-gray-400 text-xs">Processos para não deixar o carro "mofar" no pátio, acelerando a liquidez do seu negócio.</p>
+                        <p class="text-gray-400 text-xs">Treinamos seu time com o que há de mais moderno em persuasão automotiva.</p>
                     </div>
                 </div>
             </div>
